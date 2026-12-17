@@ -1,3 +1,9 @@
+## 📖 Live version
+
+here  yoiu can see a live  version of the  pallete generator 
+
+https://kamu42.github.io/ProyectoM1_CamiloCorredor/
+
 # 🎨 Color Palette Generator
 
 A responsive color palette generator built using HTML, CSS, and vanilla JavaScript.
