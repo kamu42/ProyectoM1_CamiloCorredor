@@ -176,6 +176,15 @@ function renderPalette() {
 
             card.style.backgroundColor = color;
 
+            // Create lock icon
+            const lock = document.createElement("img");
+
+            lock.src = "../Html/Assets/Icons/unlock.png";
+            lock.classList.add("unlock-icon");
+            lock.alt = "Unlock color";
+
+            card.appendChild(lock);
+
             const label = document.createElement("span");
 
             label.textContent = formatColor(color);
